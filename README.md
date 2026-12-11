@@ -36,13 +36,7 @@ license labels are a guide, not legal advice. check the original source's licens
 
 ## support · unterstützung
 
-wenn dir dieses projekt gefällt oder hilft, würde mir eine spende sehr viel bedeuten und dabei helfen, es weiterzuentwickeln. alternativ kannst du das projekt mit einem stern ⭐ im [github-repository](https://github.com/ruslanfridenli/open-sound) unterstützen. vielen dank!
-
-if you enjoy this tiny project, a small donation means a lot and helps keep it growing — or simply leave a star ⭐ on the [github repository](https://github.com/ruslanfridenli/open-sound). thank you!
-
 - **solana:** `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- **ethereum:** `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- **bitcoin:** `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
 
 please double-check the network and address before sending. crypto transfers can’t be reversed.
 
@@ -63,7 +57,6 @@ src/
     history-drawer.tsx        local favorites and download history
     license-badge.tsx         license indicator
     search-bar.tsx            keyboard-accessible search
-    support-wallets.tsx       copyable donation addresses
     track-card.tsx            track details and actions
 ```
 
